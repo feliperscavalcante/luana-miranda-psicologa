@@ -1,10 +1,10 @@
-# Luana Miranda | Psicóloga Infanto-juvenil
+# Luana Miranda | Psicóloga Infantojuvenil
 
 Landing page da psicóloga Luana Miranda (CRP 21/04016), com atendimento em Teresina e União (PI).
 
 - **Domínio:** luanamirandapsicologa.com.br
 - **Hospedagem:** GitHub Pages
-- **Versão:** 1.1 (prévia para aprovação)
+- **Versão:** 1.5 (prévia para aprovação)
 - **Desenvolvimento:** Felipe Cavalcante
 
 ## Estrutura
@@ -39,6 +39,7 @@ luana-miranda-psicologa/
 
 ## Pendências para a publicação final
 
+- [ ] Trocar o endereço do GitHub pelo domínio nas tags `og:url` e `og:image` do `index.html`
 - [ ] Criar o arquivo `CNAME` com o domínio (somente depois que o domínio estiver registrado)
 - [ ] Inserir a tag do Google Analytics no `<head>`
 - [ ] Cadastrar o site no Google Search Console
