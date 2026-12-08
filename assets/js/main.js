@@ -51,3 +51,26 @@
     ioBarra.observe(ctaHero);
   }
 }
+
+{
+  // Abas das demandas (Autismo, TDAH, Ansiedade, Depressão)
+  const abas = [...document.querySelectorAll('.abas [role="tab"]')];
+  const ativar = (aba, foco) => {
+    abas.forEach(a => {
+      const sel = a === aba;
+      a.setAttribute('aria-selected', sel);
+      a.tabIndex = sel ? 0 : -1;
+      document.getElementById(a.getAttribute('aria-controls')).hidden = !sel;
+    });
+    if (foco) aba.focus();
+  };
+  abas.forEach((aba, i) => {
+    aba.addEventListener('click', () => ativar(aba));
+    aba.addEventListener('keydown', e => {
+      const passo = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (!passo) return;
+      e.preventDefault();
+      ativar(abas[(i + passo + abas.length) % abas.length], true);
+    });
+  });
+}

@@ -4,7 +4,7 @@ Landing page da psicóloga Luana Miranda (CRP 21/04016), com atendimento em Tere
 
 - **Domínio:** luanamirandapsicologa.com.br
 - **Hospedagem:** GitHub Pages
-- **Versão:** 1.5 (prévia para aprovação)
+- **Versão:** 1.6 (prévia para aprovação)
 - **Desenvolvimento:** Felipe Cavalcante
 
 ## Estrutura
