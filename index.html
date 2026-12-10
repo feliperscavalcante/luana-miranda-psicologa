@@ -28,7 +28,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 
-<!-- Google Analytics: a tag do GA4 entra aqui na publicação final -->
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MY0YCD3XKG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MY0YCD3XKG');
+</script>
 
 <script type="application/ld+json">
 {
@@ -65,7 +72,7 @@
       <a class="link" href="#como-funciona">Como funciona</a>
       <a class="link" href="#sobre">Sobre</a>
       <a class="link" href="#onde-atendo">Onde atendo</a>
-      <a class="btn js-whats" href="#" target="_blank" rel="noopener">Agendar conversa</a>
+      <a class="btn js-whats" data-local="menu-topo" href="#" target="_blank" rel="noopener">Agendar conversa</a>
     </nav>
   </div>
 </header>
@@ -78,7 +85,7 @@
         <p class="cargo">Psicóloga infantojuvenil<span class="crp">CRP 21/04016</span></p>
         <h1 id="titulo">Promovendo o desenvolvimento infantil com acolhimento, respeito e parceria com a família.</h1>
         <p class="sub">Ciência e acolhimento a serviço do desenvolvimento infantil.</p>
-        <a class="btn js-whats" id="cta-hero" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Conversar pelo WhatsApp</a>
+        <a class="btn js-whats" data-local="topo" id="cta-hero" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Conversar pelo WhatsApp</a>
         <ul class="fatos">
           <li>7 anos de atuação</li>
           <li><span>Presencial em <span class="nw">Teresina-PI</span> e <span class="nw">União-PI</span></span></li>
@@ -101,22 +108,22 @@
         <div class="painel" role="tabpanel" id="painel-tea" aria-labelledby="aba-tea" tabindex="0">
           <h3>Transtorno do Espectro Autista (TEA)</h3>
           <div class="painel-grid"><div class="bloco"><h4>Como o acompanhamento ajuda</h4><p>Intervenção terapêutica individualizada, respeitando as necessidades e potencialidades de cada paciente.</p><ul class="focos"><li>Habilidades sociais</li><li>Comunicação funcional</li><li>Autonomia</li><li>Flexibilidade cognitiva</li><li>Atenção compartilhada</li><li>Interação social</li><li>Reconhecimento e regulação emocional</li><li>Habilidades adaptativas</li><li>Comportamentos funcionais</li></ul></div></div>
-          <p class="painel-cta">Tem dúvidas sobre o seu filho? <a class="js-whats" href="#" target="_blank" rel="noopener">Converse comigo pelo WhatsApp</a></p>
+          <p class="painel-cta">Tem dúvidas sobre o seu filho? <a class="js-whats" data-local="demanda-autismo" href="#" target="_blank" rel="noopener">Converse comigo pelo WhatsApp</a></p>
         </div>
         <div class="painel" role="tabpanel" id="painel-tdah" aria-labelledby="aba-tdah" tabindex="0" hidden>
           <h3>Transtorno do Déficit de Atenção com Hiperatividade (TDAH)</h3>
           <div class="painel-grid"><div class="bloco"><h4>Como o acompanhamento ajuda</h4><p>O processo terapêutico é individualizado. Por meio de estratégias lúdicas e intervenções baseadas em evidências, trabalhamos a autonomia, a autoestima e as habilidades necessárias para os desafios do dia a dia, com orientação e participação da família.</p><ul class="focos"><li>Atenção</li><li>Organização</li><li>Planejamento</li><li>Controle dos impulsos</li><li>Regulação emocional</li></ul></div></div>
-          <p class="painel-cta">Tem dúvidas sobre o seu filho? <a class="js-whats" href="#" target="_blank" rel="noopener">Converse comigo pelo WhatsApp</a></p>
+          <p class="painel-cta">Tem dúvidas sobre o seu filho? <a class="js-whats" data-local="demanda-tdah" href="#" target="_blank" rel="noopener">Converse comigo pelo WhatsApp</a></p>
         </div>
         <div class="painel com-sinais" role="tabpanel" id="painel-ansiedade" aria-labelledby="aba-ansiedade" tabindex="0" hidden>
           <h3>Crianças e adolescentes com ansiedade</h3>
           <div class="painel-grid"><div class="bloco"><h4>Como pode se manifestar</h4><ul class="sinais"><li>Preocupações excessivas</li><li>Medo intenso</li><li>Insegurança</li><li>Irritabilidade</li><li>Choro frequente</li><li>Dificuldade para dormir</li><li>Sintomas físicos, como dor de barriga e náuseas</li><li>Necessidade constante de segurança</li></ul></div><div class="bloco"><h4>Como o acompanhamento ajuda</h4><p>O processo terapêutico ajuda a criança e o adolescente a compreender e lidar com o que sentem, desenvolvendo segurança emocional e autonomia.</p><ul class="focos"><li>Reconhecimento das emoções</li><li>Identificação de pensamentos ansiosos</li><li>Regulação emocional</li><li>Estratégias de enfrentamento</li><li>Tolerância à frustração</li><li>Segurança emocional e autonomia</li></ul></div></div>
-          <p class="painel-cta">Tem dúvidas sobre o seu filho? <a class="js-whats" href="#" target="_blank" rel="noopener">Converse comigo pelo WhatsApp</a></p>
+          <p class="painel-cta">Tem dúvidas sobre o seu filho? <a class="js-whats" data-local="demanda-ansiedade" href="#" target="_blank" rel="noopener">Converse comigo pelo WhatsApp</a></p>
         </div>
         <div class="painel com-sinais" role="tabpanel" id="painel-depressao" aria-labelledby="aba-depressao" tabindex="0" hidden>
           <h3>Crianças e adolescentes com sintomas depressivos</h3>
           <div class="painel-grid"><div class="bloco"><h4>Como pode se manifestar</h4><ul class="sinais"><li>Tristeza persistente</li><li>Irritabilidade</li><li>Isolamento social</li><li>Perda de interesse em atividades</li><li>Alterações no sono e no apetite</li><li>Cansaço frequente</li><li>Dificuldades de concentração</li><li>Sentimentos de culpa</li><li>Baixa autoestima</li></ul></div><div class="bloco"><h4>Como o acompanhamento ajuda</h4><p>O processo terapêutico busca favorecer o bem-estar emocional e a qualidade de vida.</p><ul class="focos"><li>Expressão emocional</li><li>Autoestima</li><li>Estratégias de enfrentamento</li><li>Habilidades sociais</li><li>Resgate de interesses e atividades prazerosas</li></ul></div></div>
-          <p class="painel-cta">Tem dúvidas sobre o seu filho? <a class="js-whats" href="#" target="_blank" rel="noopener">Converse comigo pelo WhatsApp</a></p>
+          <p class="painel-cta">Tem dúvidas sobre o seu filho? <a class="js-whats" data-local="demanda-depressao" href="#" target="_blank" rel="noopener">Converse comigo pelo WhatsApp</a></p>
         </div>
       </div>
     </div>
@@ -211,7 +218,7 @@
         <article class="local">
           <h3>Online</h3>
           <p>Sessões por videochamada, com o mesmo cuidado e a mesma parceria com a família do atendimento presencial.</p>
-          <a class="js-whats" href="#" target="_blank" rel="noopener">Consultar disponibilidade</a>
+          <a class="js-whats" data-local="atendimento-online" href="#" target="_blank" rel="noopener">Consultar disponibilidade</a>
         </article>
       </div>
     </div>
@@ -236,7 +243,7 @@
     <div class="wrap">
       <h2 id="t-final">Vamos conversar sobre o seu filho?</h2>
       <p>Conte um pouco sobre o que tem observado. O primeiro contato é feito pelo WhatsApp.</p>
-      <a class="btn js-whats" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Conversar pelo WhatsApp</a>
+      <a class="btn js-whats" data-local="chamada-final" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Conversar pelo WhatsApp</a>
     </div>
   </section>
 
@@ -250,7 +257,7 @@
     </div>
     <div>
       <h3>Contato</h3>
-      <p><a class="js-whats" href="#" target="_blank" rel="noopener">(86) 99408-5225</a><br>
+      <p><a class="js-whats" data-local="rodape" href="#" target="_blank" rel="noopener">(86) 99408-5225</a><br>
       <a href="https://www.instagram.com/luanamiranda.psico/" target="_blank" rel="noopener">@luanamiranda.psico</a></p>
     </div>
     <div>
@@ -265,7 +272,7 @@
   </div>
 </footer>
 
-<div class="barra" id="barra"><a class="btn js-whats" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Conversar pelo WhatsApp</a></div>
+<div class="barra" id="barra"><a class="btn js-whats" data-local="barra-celular" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Conversar pelo WhatsApp</a></div>
 
 <script src="assets/js/main.js"></script>
 </body>

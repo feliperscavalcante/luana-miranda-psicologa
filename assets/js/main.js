@@ -3,7 +3,15 @@
   const numero = '5586994085225';
   const mensagem = 'Olá, Luana! Vim pelo site e gostaria de agendar uma primeira conversa sobre meu filho(a).';
   const link = 'https://wa.me/' + numero + '?text=' + encodeURIComponent(mensagem);
-  document.querySelectorAll('.js-whats').forEach(a => { a.href = link; });
+  document.querySelectorAll('.js-whats').forEach(a => {
+    a.href = link;
+    // Registra no Google Analytics qual botão de WhatsApp foi usado
+    a.addEventListener('click', () => {
+      if (typeof gtag === 'function') {
+        gtag('event', 'clique_whatsapp', { local: a.dataset.local || 'outro' });
+      }
+    });
+  });
 
   // Ano atual no rodapé
   const ano = document.getElementById('ano');

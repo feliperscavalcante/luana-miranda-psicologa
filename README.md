@@ -4,7 +4,7 @@ Landing page da psicóloga Luana Miranda (CRP 21/04016), com atendimento em Tere
 
 - **Domínio:** luanamirandapsicologa.com.br
 - **Hospedagem:** GitHub Pages
-- **Versão:** 1.7 (publicada no domínio oficial)
+- **Versão:** 1.8 (publicada no domínio oficial)
 - **Desenvolvimento:** Felipe Cavalcante
 
 ## Estrutura
@@ -36,12 +36,13 @@ luana-miranda-psicologa/
 | Textos | `index.html` |
 | Cores e fontes | `assets/css/style.css` (bloco `:root`) |
 | Lista de participações na mídia | `index.html`, seção "Na mídia" |
+| Medição dos cliques no WhatsApp | `assets/js/main.js` (evento `clique_whatsapp`) e atributo `data-local` de cada botão no `index.html` |
 
 ## Pendências para a publicação final
 
 - [x] Trocar o endereço do GitHub pelo domínio nas tags `og:url` e `og:image` do `index.html`
 - [x] Criar o arquivo `CNAME` com o domínio (criado pelo GitHub ao configurar o Custom domain)
-- [ ] Inserir a tag do Google Analytics no `<head>`
+- [x] Inserir a tag do Google Analytics no `<head>` (G-MY0YCD3XKG)
 - [ ] Cadastrar o site no Google Search Console
 
 ## Identidade visual
